@@ -20,13 +20,12 @@ Regression_Models_Projects/**/models/*.joblib
 # Temporary / output files
 *.log
 *.tmp
-*.csv
 *.npy
 *.npz
 *.json
 *.joblib
 # Ignore any directory named "datasets" at any depth
-datasets/
+README_generated.ipynb
 moreme/
 
 # Personal or scratch files
